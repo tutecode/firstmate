@@ -1,0 +1,8 @@
+clean start: owner=98320 recorded_start='proc-starttime=798320' supervisors=2 serving_loops=2
+after drift: recorded_start='Mon Jan  1 00:00:00 2001' process_start='proc-starttime=798320'
+after 13 ensure calls: supervisors=2 serving_loops=2 lock_owner=98320 original_owner_alive=yes
+  proc: 98182 98111 /bin/bash <T>/root/bin/fm-remote-job-worker.sh
+  proc: 98320 98182 /bin/bash <T>/root/bin/fm-remote-job-worker.sh --serve
+  proc: 98419 98320 /bin/bash <T>/root/bin/fm-remote-job-worker.sh --serve
+ownership errors in log: 0
+after stale-identity upgrade + 3 ensures: supervisors=2 serving_loops=2 lock_owner=7858 original_owner_alive=no

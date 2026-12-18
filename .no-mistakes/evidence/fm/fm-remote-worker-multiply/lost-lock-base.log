@@ -1,0 +1,4 @@
+serving loop 16997 owns the lock
+lock now names another owner (16587)
+RESULT: old serving loop STILL RUNNING after 10s beside the new owner
+lock pid after: 16587

@@ -1,0 +1,5 @@
+serving loop 26053 owns the lock
+lock now names another owner (25902)
+RESULT: old serving loop stopped
+lock pid after: 25902
+remote-job-worker: worker ownership moved to another process; stopping this serving loop
